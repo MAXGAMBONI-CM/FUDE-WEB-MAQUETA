@@ -1,0 +1,834 @@
+@media (min-width: 320px) and (max-width: 1700px) {
+
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1615px;
+    }
+
+    .header__title p {
+        font-size: 34px;
+    }
+
+
+}
+
+@media (min-width: 320px) and (max-width: 1600px) {
+
+
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1500px;
+    }
+
+    .header__title p {
+        font-size: 32px;
+    }
+
+    .header__title {
+        padding: 13px 26px;
+        padding-right: 62px;
+    }
+
+
+    .navigation__area ul li a {
+        font-size: 24px;
+        padding: 13px 57px;
+    }
+
+
+    .section__title p {
+        font-size: 32px;
+    }
+
+    .single__course__card__content h3 {
+        font-size: 46px;
+        margin-bottom: 5px;
+    }
+
+    .single__course__card__content p {
+        font-size: 21px;
+        margin-bottom: 10px;
+    }
+
+    .single__course__card__content h2 {
+        font-size: 34px;
+    }
+
+    .single__course__card__footer h4 {
+        font-size: 25px;
+    }
+
+    .single__course__card__footer h4 span {
+        font-size: 18px;
+    }
+
+    .course__btn a {
+        width: 130px;
+    }
+
+
+}
+
+@media (min-width: 320px) and (max-width: 1500px) {
+
+
+    .header__btn {
+        font-size: 15px;
+        padding: 10px 26px;
+    }
+
+    .single__course__card__content h4 {
+        font-size: 40px;
+    }
+
+    .single__course__card__content h4 span {
+        font-size: 33px;
+    }
+
+    .whatsapp__btn {
+        margin-left: 10px;
+        max-width: 45px;
+    }
+
+    .header__right a {
+        max-width: 125px;
+        display: block;
+    }
+
+    .header__title p {
+        font-size: 28px;
+    }
+
+    .header__logo {
+        max-width: 153px;
+        margin-right: 29px;
+    }
+
+    .hero__area .container {
+        max-width: 1250px;
+        padding: 70px 15px;
+    }
+
+    .navigation__area ul li a {
+        font-size: 22px;
+        padding: 12px 50px;
+    }
+
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1400px;
+    }
+
+
+
+    .single__course__card__main {
+        min-height: 495px;
+    }
+
+    .single__course__card__content h3 {
+        font-size: 46px;
+        margin-bottom: 6px;
+    }
+
+    .single__course__card__content h3 b {
+        font-size: 35px;
+    }
+
+    .single__course__card__content p {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .single__course__card__content h5 {
+        font-size: 23px;
+    }
+
+    .course__btn a {
+        width: 120px;
+        font-size: 15px;
+    }
+
+    .single__course__card__footer p {
+        font-size: 13px;
+        margin-right: 5px;
+    }
+
+    .single__course__card__footer h4 span {
+        font-size: 17px;
+        margin-left: -1px;
+    }
+
+    .section__title p {
+        font-size: 29px;
+    }
+
+    .section__title {
+        padding: 12px 20px;
+        padding-right: 48px;
+        margin-bottom: 61px;
+    }
+
+
+
+}
+
+@media (min-width: 320px) and (max-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1200px;
+    }
+
+    .single__course__card__content h4 {
+        font-size: 34px;
+        margin-bottom: 4px;
+    }
+
+    .single__course__card__content h4 span {
+        font-size: 26px;
+        display: block;
+    }
+
+    .single__course__card__content h3 {
+        font-size: 37px;
+        margin-bottom: 4px;
+        padding: 0;
+    }
+
+    .single__course__card__content h5 {
+        font-size: 20px;
+    }
+
+    .single__course__card__content h3 b {
+        font-size: 31px;
+    }
+
+    .single__course__card__content h2 {
+        font-size: 28px;
+    }
+
+    .single__course__card__content p {
+        font-size: 18px;
+        margin-bottom: 9px;
+    }
+
+
+    .single__course__card__main__bottom__content p span {
+        margin-bottom: 3px;
+    }
+
+    .single__course__card__main__bottom__content {
+        bottom: 20px;
+        max-width: 275px;
+        padding: 0 16px;
+    }
+
+    .single__course__card__main__bottom__content p {
+        font-size: 13px;
+    }
+
+    .course__btn a {
+        width: 91px;
+        font-size: 14px;
+        height: 36px;
+    }
+
+    .single__course__card__footer h4 {
+        font-size: 22px;
+    }
+
+    .single__course__card__footer h4 span {
+        font-size: 14px;
+        margin-left: -2px;
+    }
+
+    .navigation__area ul li a {
+        font-size: 19px;
+        padding: 12px 41px;
+        margin: 5px 7px;
+    }
+
+    .section__title p {
+        font-size: 27px;
+    }
+
+
+    .section__title {
+        padding: 11px 18px;
+        padding-right: 43px;
+        margin-bottom: 58px;
+    }
+
+    .single__course__card__main {
+        min-height: 405px;
+        padding-top: 106px;
+        padding-bottom: 120px;
+    }
+
+    .hero__area .container {
+        max-width: 1150px;
+    }
+
+    .hero__form__wrapper h5 {
+        font-size: 27px;
+    }
+
+    .header__logo {
+        margin-left: -15px;
+    }
+
+}
+
+@media (min-width: 320px) and (max-width: 1200px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 990px;
+    }
+
+    .header__btn {
+        font-size: 15px;
+        padding: 9px 23px;
+    }
+
+    .hero__area .container {
+        max-width: 975px;
+        padding-top: 60px;
+    }
+
+    .hero__form__wrapper {
+        border-radius: 18px;
+        padding: 25px 30px;
+    }
+
+    .hero__form__wrapper h5 {
+        font-size: 24px;
+    }
+
+    .footer__menu ul li a {
+        font-size: 15px;
+    }
+
+
+    .footer__logo {
+        margin-right: 40px;
+        margin-top: -15px;
+    }
+
+    .header__title p {
+        font-size: 24px;
+    }
+
+    .header__logo {
+        margin-left: -14px;
+        max-width: 129px;
+        margin-right: 12px;
+    }
+
+    .header__title {
+        padding: 13px 19px;
+        padding-right: 38px;
+    }
+
+    .header__right a {
+        max-width: 101px;
+    }
+
+    .header {
+        padding: 22px 0;
+    }
+
+    .navigation__area ul li a {
+        font-size: 18px;
+        padding: 12px 34px;
+        margin: 5px 6px;
+    }
+
+
+
+
+
+}
+
+@media (min-width: 320px) and (max-width: 991px) {
+
+    .single__card {
+        margin-bottom: 16px;
+        text-align: center;
+    }
+
+    .header__contact {
+        order: 1;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .header .container {
+        flex-wrap: wrap;
+    }
+
+    .cards__area {
+        padding: 30px 0;
+    }
+
+
+
+
+
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 760px;
+    }
+
+    .single__course__card__content h3 {
+        font-size: 38px;
+    }
+
+    .single__course__card__footer h4 {
+        font-size: 26px;
+    }
+
+    .single__course__card__footer p {
+        font-size: 15px;
+        margin-right: 8px;
+    }
+
+    .single__course__card__footer h4 span {
+        font-size: 18px;
+        margin-left: -1px;
+    }
+
+    .single__course__card__content h5 {
+        font-size: 19px;
+    }
+
+    .single__course__card__content h2 {
+        font-size: 31px;
+    }
+
+
+    .course__btn a {
+        width: 110px;
+        font-size: 15px;
+        height: 38px;
+    }
+
+    .single__course__card {
+        margin-bottom: 50px;
+    }
+
+    .footer__logo {
+        margin-right: 18px;
+        margin-top: -12px;
+    }
+
+    .footer__menu ul li a {
+        font-size: 15px;
+        margin-right: -53px;
+        margin-bottom: 9px;
+    }
+
+    .footer-logo__2 {
+        max-width: 130px;
+        margin: 0 auto;
+    }
+
+
+    .footer__item p {
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+
+    .footer__social a {
+        font-size: 32px;
+        margin-left: 20px;
+    }
+
+    .footer__social {
+        padding-top: 32px;
+    }
+
+    #scrollUp {
+        width: 55px;
+        height: 55px;
+        right: 15px;
+        bottom: 14px;
+        font-size: 25px;
+    }
+
+    .footer {
+        padding: 60px 0;
+        margin-top: 45px;
+    }
+
+
+
+    .header .container {
+        max-width: 99%;
+    }
+
+    .header { 
+        padding: 18px 0; 
+	background: linear-gradient(180deg, #FFFFFFFC 0%, #FFF 76.23%, rgba(255, 255, 255, 0) 100%);
+}
+
+    .hero__area .container {
+        max-width: 700px;
+        padding-top: 0;
+    }
+
+    .header__title p {
+        font-size: 22px;
+    }
+
+    .header__logo {
+        margin-left: -14px;
+        max-width: 115px;
+        margin-right: 20px;
+    }
+
+    .header__title {
+        padding: 12px 18px;
+        padding-right: 51px;
+    }
+
+    .header__right a {
+        max-width: 97px;
+    }
+
+    .navigation__area ul li a {
+        font-size: 16px;
+        padding: 11px 23px;
+        margin: 5px 5px;
+    }
+
+    .navigation__area {
+        padding: 23px 0;
+        padding-top: 5px;
+    }
+
+    .section__title p {
+        font-size: 22px;
+    }
+
+    .section__title {
+        padding: 11px 12px;
+        padding-right: 35px;
+        margin-bottom: 52px;
+    }
+
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 320px) and (max-width: 767px) {
+    .single__course__card__content h5 {
+        font-size: 18px;
+    }
+
+    .header__contact {
+        order: unset;
+        width: auto;
+        justify-content: center;
+    }
+
+    .single__course__card__main {
+        padding-left: 23px;
+        padding-right: 23px;
+    }
+
+    .footer__item.d-flex {
+        flex-direction: column;
+        align-items: center;
+        padding-right: 25px;
+    }
+
+    .footer__logo {
+        margin-right: 15px;
+        margin-top: -16px;
+    }
+
+    .nice-select .option {
+        padding: 12px 0;
+        padding-left: 18px;
+        padding-right: 29px;
+        font-size: 14px;
+    }
+
+    .single__course__card__content h2 {
+        font-size: 28px;
+    }
+
+
+
+    .header__title {
+        display: none;
+    }
+
+    .single__course__card__content h3 b {
+        font-size: 30px;
+    }
+
+
+    .hero__thumb {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .hero__area .container {
+        max-width: 560px;
+        padding-top: 0;
+    }
+
+
+
+    .hero__form__wrapper {
+        padding: 23px 33px;
+    }
+
+
+    .hero__form__wrapper h5 {
+        font-size: 26px;
+    }
+
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 595px;
+    }
+
+    .courses__wrapper .col-xl-3 {
+        width: 50%;
+    }
+
+    .single__course__card__content h3 {
+        font-size: 33px;
+        margin-bottom: 4px;
+    }
+
+    .course__btn a {
+        width: 97px;
+        font-size: 14px;
+        height: 35px;
+    }
+
+
+
+    .single__course__card__footer p {
+        font-size: 12px;
+        margin-right: 5px;
+    }
+
+    .single__course__card__footer h4 {
+        font-size: 21px;
+    }
+
+    .single__course__card__footer h4 span {
+        font-size: 13px;
+        margin-left: -2px;
+    }
+
+
+    .single__course__card {
+        margin-bottom: 42px;
+    }
+
+
+    .section__title {
+        padding: 11px 12px;
+        padding-right: 32px;
+        margin-bottom: 50px;
+    }
+
+    .footer__item.text-center {
+        padding-top: 40px;
+    }
+
+    .footer__social.d-flex.align-items-center.justify-content-end {
+        justify-content: center !important;
+    }
+
+    .footer__social a:first-child {
+        margin-left: 0;
+    }
+
+    #scrollUp {
+        width: 45px;
+        height: 45px;
+        right: 11px;
+        bottom: 10px;
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 320px) and (max-width: 575px) {
+
+
+
+    .header__btn {
+        font-size: 14px;
+        padding: 8px 22px;
+    }
+
+    .whatsapp__btn {
+        margin-left: 6px;
+        max-width: 40px;
+    }
+
+    .header__logo {
+        margin-right: 6px;
+    }
+
+
+
+
+    .navigation__area .d-flex.p-0.flex-wrap.align-items-center.justify-content-center {
+        justify-content: flex-start !important;
+    }
+
+    .form__submit__btn button {
+        height: 41px;
+        width: 115px;
+        font-size: 17px;
+    }
+
+    .navigation__area .d-flex li:nth-child(3) {
+        order: 1;
+    }
+
+    .single__course__card__main__logo {
+        right: 24px;
+        top: 23px;
+    }
+
+    .single__course__card__main {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .header {
+        padding: 14px 0;
+    }
+
+    .single__course__card__content h3 {
+        font-size: 42px;
+        margin-bottom: 4px;
+    }
+
+    .single__course__card__content h3 b {
+        font-size: 33px;
+    }
+
+    .single__course__card__content h5 {
+        font-size: 20px;
+    }
+
+    .hero__form__wrapper h5 {
+        font-size: 21px;
+    }
+
+    .hero__form__wrapper {
+        padding: 20px 25px;
+    }
+
+    .single__input__item label {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .single__input__item .form-control {
+        height: 50px;
+        padding: 0 16px;
+    }
+
+    .mobile-input {
+        padding: 0 6px;
+        flex: 0 0 65px;
+    }
+
+
+    .mobile__input__wrap {
+        margin: 0 -6px;
+    }
+
+    .mobile__input__main {
+        padding: 0 6px;
+    }
+
+    .hero__area .container {
+        max-width: 560px;
+        padding-top: 0;
+        padding-bottom: 52px;
+    }
+
+    .navigation__area ul li a {
+        font-size: 15px;
+        padding: 9px 19px;
+        margin: 5px 4px;
+    }
+
+    .section__title p {
+        font-size: 18px;
+    }
+
+    .section__title {
+        padding: 10px 10px;
+        padding-right: 29px;
+        margin-bottom: 46px;
+    }
+
+
+
+
+
+
+    .courses__wrapper .col-xl-3 {
+        width: 100%;
+    }
+
+    .single__course__card {
+        max-width: 350px;
+        margin: 0 auto;
+        margin-bottom: 40px;
+    }
+
+    .single__course__card__footer h4 {
+        font-size: 25px;
+    }
+
+    .single__course__card__footer h4 span {
+        font-size: 17px;
+        margin-left: -1px;
+    }
+
+    .single__course__card__footer p {
+        font-size: 14px;
+        margin-right: 10px;
+    }
+
+    .course__btn a {
+        width: 106px;
+        font-size: 14px;
+        height: 37px;
+    }
+
+    .footer {
+        padding: 55px 0;
+        margin-top: 38px;
+    }
+
+    #scrollUp {
+        width: 40px;
+        height: 40px;
+        right: 9px;
+        bottom: 8px;
+        font-size: 18px;
+    }
+
+
+
+}
+
+@media (min-width: 320px) and (max-width: 450px) {
+    .header__contact {
+        order: 1;
+        width: 100%;
+        justify-content: center;
+    }
+}
